@@ -35,3 +35,10 @@ https://shahin-saraei.github.io/shahin-saraei-karate/
 ## SEO
 
 صفحه برای ایندکس‌شدن قابل دسترس است و شامل عنوان، توضیحات، canonical، داده ساختاریافته و نقشه سایت است. پس از فعال‌شدن GitHub Pages، نشانی بالا را در Google Search Console ثبت و sitemap را ارسال کنید. رتبه و زمان نمایش در نتایج گوگل تضمین‌شدنی نیست.
+
+
+## SEO and image visibility
+
+- The page includes a canonical URL, descriptive Persian title and description, Person/WebSite/WebPage structured data, crawlable HTML image elements with descriptive alt text, robots.txt, and an image sitemap.
+- After publishing, verify the exact URL-prefix property in Google Search Console and submit `/sitemap.xml`. Use URL Inspection to request a crawl of the homepage.
+- Search appearance and rankings are not guaranteed; publish only verified information and keep the athlete's own public profiles consistent with the website name.
