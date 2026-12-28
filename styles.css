@@ -53,3 +53,6 @@
 .honors-evidence-note{margin-top:24px;padding:18px 20px;border-right:2px solid var(--gold);background:rgba(255,255,255,.035);color:var(--muted);font-size:12px;line-height:2.2}
 .honors-page-footer{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 @media(max-width:700px){.honors-page-hero{padding:42px 0 24px}.honors-page-content{padding:26px 0 65px}.honor-proof-grid{grid-template-columns:1fr}.honor-proof-card img{height:250px}.honor-proof-copy{padding:20px}.honor-proof-copy h2{font-size:19px}}
+
+.name-variants-note{margin-top:16px;padding:12px 14px;border-right:2px solid rgba(215,173,98,.42);background:rgba(255,255,255,.025);color:var(--muted);font-size:11px;line-height:2.1}
+.name-variants-note strong{color:#e4d7bd;font-weight:700}
