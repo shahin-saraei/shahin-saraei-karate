@@ -30,3 +30,29 @@
 .featured-poster .featured-poster-image img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;background:transparent;filter:none;border-radius:3px;}
 .featured-poster:hover .featured-poster-image img{transform:none;filter:none;}
 @media(max-width:700px){.featured-poster{grid-template-columns:1fr;gap:20px;padding:18px;}.featured-poster-copy{align-items:flex-start;}.featured-poster-copy strong{font-size:24px;}.featured-poster-copy>span:not(.section-kicker):not(.featured-poster-cta){font-size:12px;}.featured-poster-image{width:min(100%,390px);max-width:390px;}.gallery-item img{object-position:center;}}
+
+
+/* Dedicated athlete honors page and internal-link styling. */
+.honors-page-cta{margin-top:24px;display:flex;justify-content:center}
+.honors-page-hero{padding:58px 0 34px;background:linear-gradient(180deg,#121a22,#0d131a)}
+.honors-page-hero .section-kicker{display:block}
+.honors-page-hero h1{font-size:clamp(30px,4.5vw,48px);line-height:1.55;margin:12px 0;color:#f1eadc}
+.honors-page-hero p{max-width:780px;color:var(--muted);font-size:14px;line-height:2.2}
+.honors-page-content{padding:36px 0 90px;background:#0d131a}
+.honors-breadcrumb{font-size:11px;color:var(--muted);margin-bottom:26px}
+.honors-breadcrumb a{color:var(--gold2)}
+.honor-proof-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.honor-proof-card{overflow:hidden;border:1px solid rgba(215,173,98,.28);background:linear-gradient(145deg,#17212b,#101820 75%);border-radius:8px}
+.honor-proof-card img{display:block;width:100%;height:300px;object-fit:contain;object-position:center;background:#080d12;padding:12px}
+.honor-proof-copy{padding:24px}
+.honor-proof-copy .honor-category{display:block}
+.honor-proof-copy h2{font-size:21px;line-height:1.7;margin:8px 0 12px;color:#f1eadc}
+.honor-proof-copy p{font-size:13px;line-height:2.2;color:var(--muted);margin:0 0 18px}
+.honor-proof-meta{display:flex;gap:8px;flex-wrap:wrap}
+.honor-proof-meta span{font-size:11px;color:#e3ddcf;background:rgba(255,255,255,.06);padding:6px 10px;border-radius:4px}
+.honors-evidence-note{margin-top:24px;padding:18px 20px;border-right:2px solid var(--gold);background:rgba(255,255,255,.035);color:var(--muted);font-size:12px;line-height:2.2}
+.honors-page-footer{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){.honors-page-hero{padding:42px 0 24px}.honors-page-content{padding:26px 0 65px}.honor-proof-grid{grid-template-columns:1fr}.honor-proof-card img{height:250px}.honor-proof-copy{padding:20px}.honor-proof-copy h2{font-size:19px}}
+
+.name-variants-note{margin-top:16px;padding:12px 14px;border-right:2px solid rgba(215,173,98,.42);background:rgba(255,255,255,.025);color:var(--muted);font-size:11px;line-height:2.1}
+.name-variants-note strong{color:#e4d7bd;font-weight:700}

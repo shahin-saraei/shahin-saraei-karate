@@ -1,0 +1,39 @@
+name: Notify IndexNow after Pages deployment
+
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  submit-indexnow:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'github-pages')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify IndexNow about the deployed pages
+        env:
+          INDEXNOW_KEY: ff4c743fdf15d90bccc37f8febb209e3
+          INDEXNOW_KEY_LOCATION: https://shahin-saraei.github.io/shahin-saraei-karate/ff4c743fdf15d90bccc37f8febb209e3.txt
+        run: |
+          set -euo pipefail
+
+          curl --fail-with-body --silent --show-error \
+            --request POST \
+            --url "https://api.indexnow.org/indexnow" \
+            --header "Content-Type: application/json; charset=utf-8" \
+            --data-binary @- <<JSON
+          {
+            "host": "shahin-saraei.github.io",
+            "key": "${INDEXNOW_KEY}",
+            "keyLocation": "${INDEXNOW_KEY_LOCATION}",
+            "urlList": [
+              "https://shahin-saraei.github.io/shahin-saraei-karate/",
+              "https://shahin-saraei.github.io/shahin-saraei-karate/honors.html"
+            ]
+          }
+          JSON
