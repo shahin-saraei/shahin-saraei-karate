@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shahin-saraei.github.io/shahin-saraei-karate/athlete-sitemap.xml
-Sitemap: https://shahin-saraei.github.io/shahin-saraei-karate/sitemap.txt
+Sitemap: https://shahin-saraei.github.io/shahin-saraei-karate/sitemap.xml
