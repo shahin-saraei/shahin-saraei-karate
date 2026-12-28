@@ -17,8 +17,8 @@ jobs:
     steps:
       - name: Notify IndexNow about the deployed pages
         env:
-          INDEXNOW_KEY: 7a2e760b78eb79d291227608e8832f57
-          INDEXNOW_KEY_LOCATION: https://shahin-saraei.github.io/shahin-saraei-karate/7a2e760b78eb79d291227608e8832f57.txt
+          INDEXNOW_KEY: ff4c743fdf15d90bccc37f8febb209e3
+          INDEXNOW_KEY_LOCATION: https://shahin-saraei.github.io/shahin-saraei-karate/ff4c743fdf15d90bccc37f8febb209e3.txt
         run: |
           set -euo pipefail
 
