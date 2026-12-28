@@ -2,46 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shahin-saraei.github.io/shahin-saraei-karate/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <image:image>
-      <image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/hero-kyokushin-award.webp</image:loc>
-      <image:title>شاهین سرائی‌پور با مدال و گواهی قهرمانی کیوکوشین</image:title>
-      <image:caption>شاهین سرائی‌پور، مدال طلای کشوری کیوکوشین کاراته</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/shahin-portrait.webp</image:loc>
-      <image:title>تصویر شاهین سرائی‌پور در لباس کیوکوشین</image:title>
-      <image:caption>شاهین سرائی‌پور، ورزشکار کیوکوشین کاراته از استان فارس</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/kyokushin-national-medal.webp</image:loc>
-      <image:title>شاهین سرائی‌پور با مدال و گواهی مقام اول کشوری</image:title>
-      <image:caption>مدال طلای کشوری کیوکوشین شاهین سرائی‌پور</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/kyokushin-achievements-poster.webp</image:loc>
-      <image:title>پوستر افتخارات ورزشی شاهین سرائی‌پور</image:title>
-      <image:caption>معرفی افتخارات شاهین سرائی‌پور در کیوکوشین و چوگو</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/kyokushin-news-poster.webp</image:loc>
-      <image:title>پوستر خبری قهرمانی شاهین سرائی‌پور در کیوکوشین</image:title>
-      <image:caption>قهرمانی کشوری کیوکوشین شاهین سرائی‌پور</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/chogo-team-champions.webp</image:loc>
-      <image:title>تیم چوگو استان فارس پس از قهرمانی کشور</image:title>
-      <image:caption>تیم قهرمان چوگو استان فارس</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/chogo-team-photo.webp</image:loc>
-      <image:title>عکس گروهی تیم چوگو و همراهان</image:title>
-      <image:caption>تیم چوگو استان فارس</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/chogo-team-training.webp</image:loc>
-      <image:title>تمرین و آمادگی تیم چوگو</image:title>
-      <image:caption>تمرین تیم چوگو استان فارس</image:caption>
-    </image:image>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/hero-kyokushin-award.webp</image:loc><image:title>شاهین سرائی‌پور با مدال و گواهی قهرمانی کیوکوشین</image:title><image:caption>شاهین سرائی‌پور، مدال طلای کشوری کیوکوشین کاراته</image:caption></image:image>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/shahin-portrait.webp</image:loc><image:title>تصویر شاهین سرائی‌پور در لباس کیوکوشین</image:title><image:caption>شاهین سرائی‌پور، ورزشکار کیوکوشین کاراته از آباده، استان فارس</image:caption></image:image>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/kyokushin-national-medal.webp</image:loc><image:title>مدال و گواهی مقام اول کشوری شاهین سرائی‌پور در کیوکوشین</image:title><image:caption>مدال طلای کشوری کیوکوشین شاهین سرائی‌پور</image:caption></image:image>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/kyokushin-achievements-poster.webp</image:loc><image:title>پوستر افتخارات ورزشی شاهین سرائی‌پور</image:title><image:caption>معرفی افتخارات شاهین سرائی‌پور در کیوکوشین و چوگو</image:caption></image:image>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/kyokushin-news-poster.webp</image:loc><image:title>پوستر خبری قهرمانی شاهین سرائی‌پور در کیوکوشین</image:title><image:caption>قهرمانی کشوری کیوکوشین شاهین سرائی‌پور</image:caption></image:image>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/chogo-team-champions.webp</image:loc><image:title>تیم چوگو استان فارس پس از قهرمانی کشور</image:title><image:caption>تیم قهرمان چوگو استان فارس</image:caption></image:image>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/chogo-team-photo.webp</image:loc><image:title>تصویر گروهی تیم چوگو و همراهان</image:title><image:caption>تیم چوگو استان فارس</image:caption></image:image>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/chogo-team-training.webp</image:loc><image:title>تمرین و آمادگی تیم چوگو</image:title><image:caption>تمرین تیم چوگو استان فارس</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://shahin-saraei.github.io/shahin-saraei-karate/honors.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/kyokushin-national-medal.webp</image:loc><image:title>مدال طلای کشوری کیوکوشین کاراته شاهین سرائی‌پور</image:title><image:caption>شاهین سرائی‌پور، مقام اول مسابقات کشوری کیوکوشین در مشهد</image:caption></image:image>
+    <image:image><image:loc>https://shahin-saraei.github.io/shahin-saraei-karate/assets/kyokushin-achievements-poster.webp</image:loc><image:title>پوستر افتخارات کشوری کیوکوشین و چوگو شاهین سرائی‌پور</image:title><image:caption>دو مدال طلای کشوری شاهین سرائی‌پور</image:caption></image:image>
   </url>
 </urlset>
